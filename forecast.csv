@@ -1,0 +1,9 @@
+Division,Data month,Current alert,Predicted next-month alert,Probability of HIGH
+Barishal,December 2025,High,High,0.9
+Chattogram,December 2025,High,High,0.92
+Dhaka,December 2025,High,High,0.97
+Khulna,December 2025,Medium,Medium,0.04
+Mymensingh,December 2025,Medium,Medium,0.03
+Rajshahi,December 2025,Medium,Very Low,0.01
+Rangpur,December 2025,Low,Very Low,0.0
+Sylhet,December 2025,Low,Low,0.0
