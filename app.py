@@ -17,10 +17,10 @@ st.set_page_config(page_title="Dengue Early Warning Â· Bangladesh", page_icon="ð
 # ---------- Data ----------
 @st.cache_data
 def load_data():
-    forecast = pd.read_csv("dashboard_data/forecast.csv")
-    history = pd.read_csv("dashboard_data/history.csv")
-    importance = pd.read_csv("dashboard_data/importance.csv")
-    cases = pd.read_csv("dashboard_data/cases.csv")
+    forecast = pd.read_csv("forecast.csv")
+    history = pd.read_csv("history.csv")
+    importance = pd.read_csv("importance.csv")
+    cases = pd.read_csv("cases.csv")
     return forecast, history, importance, cases
 
 forecast, history, importance, cases = load_data()
