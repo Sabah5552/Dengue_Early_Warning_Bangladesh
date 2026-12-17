@@ -1,0 +1,193 @@
+Division,Month,Actual alert,Predicted alert
+Barishal,2024-01,High,High
+Barishal,2024-02,Medium,Medium
+Barishal,2024-03,Medium,Low
+Barishal,2024-04,Medium,Low
+Barishal,2024-05,Medium,High
+Barishal,2024-06,Medium,High
+Barishal,2024-07,Medium,Medium
+Barishal,2024-08,High,High
+Barishal,2024-09,High,Medium
+Barishal,2024-10,High,High
+Barishal,2024-11,High,High
+Barishal,2024-12,High,High
+Barishal,2025-01,Medium,High
+Barishal,2025-02,Medium,Medium
+Barishal,2025-03,Medium,Low
+Barishal,2025-04,High,Medium
+Barishal,2025-05,High,High
+Barishal,2025-06,High,High
+Barishal,2025-07,High,High
+Barishal,2025-08,High,High
+Barishal,2025-09,High,High
+Barishal,2025-10,High,High
+Barishal,2025-11,High,High
+Barishal,2025-12,High,High
+Chattogram,2024-01,Medium,High
+Chattogram,2024-02,Medium,Medium
+Chattogram,2024-03,Medium,Low
+Chattogram,2024-04,Medium,Low
+Chattogram,2024-05,Medium,Medium
+Chattogram,2024-06,Medium,High
+Chattogram,2024-07,High,Medium
+Chattogram,2024-08,High,High
+Chattogram,2024-09,High,High
+Chattogram,2024-10,High,High
+Chattogram,2024-11,High,High
+Chattogram,2024-12,High,High
+Chattogram,2025-01,Medium,High
+Chattogram,2025-02,Medium,Medium
+Chattogram,2025-03,Medium,Low
+Chattogram,2025-04,Medium,Medium
+Chattogram,2025-05,Medium,High
+Chattogram,2025-06,High,Medium
+Chattogram,2025-07,High,High
+Chattogram,2025-08,High,High
+Chattogram,2025-09,High,High
+Chattogram,2025-10,High,High
+Chattogram,2025-11,High,High
+Chattogram,2025-12,High,High
+Dhaka,2024-01,High,High
+Dhaka,2024-02,Medium,High
+Dhaka,2024-03,Medium,Medium
+Dhaka,2024-04,Medium,Medium
+Dhaka,2024-05,High,High
+Dhaka,2024-06,High,High
+Dhaka,2024-07,High,High
+Dhaka,2024-08,High,High
+Dhaka,2024-09,High,High
+Dhaka,2024-10,High,High
+Dhaka,2024-11,High,High
+Dhaka,2024-12,High,High
+Dhaka,2025-01,High,High
+Dhaka,2025-02,Medium,High
+Dhaka,2025-03,Medium,Medium
+Dhaka,2025-04,High,Medium
+Dhaka,2025-05,High,High
+Dhaka,2025-06,High,High
+Dhaka,2025-07,High,High
+Dhaka,2025-08,High,High
+Dhaka,2025-09,High,High
+Dhaka,2025-10,High,High
+Dhaka,2025-11,High,High
+Dhaka,2025-12,High,High
+Khulna,2024-01,Medium,High
+Khulna,2024-02,Low,Low
+Khulna,2024-03,Low,Low
+Khulna,2024-04,Low,Low
+Khulna,2024-05,Low,Medium
+Khulna,2024-06,Medium,Medium
+Khulna,2024-07,Medium,High
+Khulna,2024-08,High,High
+Khulna,2024-09,High,High
+Khulna,2024-10,High,High
+Khulna,2024-11,High,High
+Khulna,2024-12,High,High
+Khulna,2025-01,Medium,High
+Khulna,2025-02,Medium,Low
+Khulna,2025-03,Low,Low
+Khulna,2025-04,Low,Low
+Khulna,2025-05,Medium,Medium
+Khulna,2025-06,Medium,High
+Khulna,2025-07,High,High
+Khulna,2025-08,High,High
+Khulna,2025-09,High,High
+Khulna,2025-10,High,High
+Khulna,2025-11,High,High
+Khulna,2025-12,Medium,High
+Mymensingh,2024-01,Low,Medium
+Mymensingh,2024-02,Low,Low
+Mymensingh,2024-03,Low,Low
+Mymensingh,2024-04,Low,Low
+Mymensingh,2024-05,Low,Medium
+Mymensingh,2024-06,Low,Medium
+Mymensingh,2024-07,Medium,Medium
+Mymensingh,2024-08,Medium,Low
+Mymensingh,2024-09,High,High
+Mymensingh,2024-10,High,High
+Mymensingh,2024-11,High,High
+Mymensingh,2024-12,High,High
+Mymensingh,2025-01,Medium,Medium
+Mymensingh,2025-02,Low,Low
+Mymensingh,2025-03,Low,Low
+Mymensingh,2025-04,Low,Low
+Mymensingh,2025-05,Low,Medium
+Mymensingh,2025-06,Medium,Medium
+Mymensingh,2025-07,Medium,High
+Mymensingh,2025-08,Medium,High
+Mymensingh,2025-09,High,Medium
+Mymensingh,2025-10,High,High
+Mymensingh,2025-11,High,High
+Mymensingh,2025-12,Medium,High
+Rajshahi,2024-01,Medium,High
+Rajshahi,2024-02,Low,Low
+Rajshahi,2024-03,Low,Very Low
+Rajshahi,2024-04,Low,Low
+Rajshahi,2024-05,Low,Low
+Rajshahi,2024-06,Low,Low
+Rajshahi,2024-07,Low,Low
+Rajshahi,2024-08,Medium,Medium
+Rajshahi,2024-09,High,High
+Rajshahi,2024-10,High,High
+Rajshahi,2024-11,High,High
+Rajshahi,2024-12,High,High
+Rajshahi,2025-01,Medium,Medium
+Rajshahi,2025-02,Low,Low
+Rajshahi,2025-03,Low,Low
+Rajshahi,2025-04,Low,Low
+Rajshahi,2025-05,Low,Low
+Rajshahi,2025-06,Medium,Low
+Rajshahi,2025-07,High,High
+Rajshahi,2025-08,High,High
+Rajshahi,2025-09,High,High
+Rajshahi,2025-10,High,High
+Rajshahi,2025-11,High,High
+Rajshahi,2025-12,Medium,Medium
+Rangpur,2024-01,Low,Low
+Rangpur,2024-02,Very Low,Low
+Rangpur,2024-03,Very Low,Very Low
+Rangpur,2024-04,Very Low,Very Low
+Rangpur,2024-05,Low,Low
+Rangpur,2024-06,Very Low,Low
+Rangpur,2024-07,Low,Low
+Rangpur,2024-08,Low,Low
+Rangpur,2024-09,Medium,Medium
+Rangpur,2024-10,High,High
+Rangpur,2024-11,Medium,Medium
+Rangpur,2024-12,Medium,Medium
+Rangpur,2025-01,Low,Low
+Rangpur,2025-02,Very Low,Low
+Rangpur,2025-03,Very Low,Very Low
+Rangpur,2025-04,Very Low,Very Low
+Rangpur,2025-05,Low,Very Low
+Rangpur,2025-06,Low,Medium
+Rangpur,2025-07,Medium,Low
+Rangpur,2025-08,Medium,Medium
+Rangpur,2025-09,Medium,Medium
+Rangpur,2025-10,Medium,Medium
+Rangpur,2025-11,Medium,Medium
+Rangpur,2025-12,Low,Medium
+Sylhet,2024-01,Low,Low
+Sylhet,2024-02,Very Low,Very Low
+Sylhet,2024-03,Very Low,Very Low
+Sylhet,2024-04,Low,Very Low
+Sylhet,2024-05,Low,Very Low
+Sylhet,2024-06,Very Low,Low
+Sylhet,2024-07,Very Low,Low
+Sylhet,2024-08,Very Low,Low
+Sylhet,2024-09,Low,Low
+Sylhet,2024-10,Medium,Medium
+Sylhet,2024-11,Very Low,Medium
+Sylhet,2024-12,Medium,Low
+Sylhet,2025-01,Low,Low
+Sylhet,2025-02,Very Low,Low
+Sylhet,2025-03,Low,Very Low
+Sylhet,2025-04,Very Low,Very Low
+Sylhet,2025-05,Low,Very Low
+Sylhet,2025-06,Low,Medium
+Sylhet,2025-07,Low,Medium
+Sylhet,2025-08,Medium,Medium
+Sylhet,2025-09,Medium,Medium
+Sylhet,2025-10,Medium,High
+Sylhet,2025-11,Medium,Medium
+Sylhet,2025-12,Low,Low
