@@ -86,13 +86,13 @@ with left:
         fig_map.add_trace(go.Scattergeo(
             lat=sub["Lat"], lon=sub["Lon"], text=sub["Division"], mode="markers+text",
             textposition="top center", name=level,
-            marker=dict(size=26, color=ALERT_COLOURS[level], line=dict(width=1, color="white")),
+            marker=dict(size=18, color=ALERT_COLOURS[level], line=dict(width=1, color="white")),
             customdata=sub[["Current alert", "Probability of HIGH"]].values,
             hovertemplate="<b>%{text}</b><br>Forecast: " + level +
                           "<br>Current: %{customdata[0]}<br>P(High): %{customdata[1]:.0%}<extra></extra>",
         ))
     fig_map.update_geos(
-        lataxis_range=[20.5, 26.8], lonaxis_range=[87.8, 92.8],
+        center=dict(lat=23.75, lon=90.3), projection_scale=55,
         showcountries=True, countrycolor="#999", showland=True, landcolor="#f2f2f2",
         showocean=True, oceancolor="#dbe9f6", showrivers=True, rivercolor="#9cc3e6",
         resolution=50, projection_type="mercator",
